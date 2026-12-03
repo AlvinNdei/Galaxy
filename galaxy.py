@@ -3,7 +3,7 @@ import colorsys #color conversion module
 import math #module for mathematical operations
 import random #module that helps in randomizing 
 
-random.seed(7)
+random.seed(7)#p
 TILT=0.45
 
 screen =turtle.Screen()
