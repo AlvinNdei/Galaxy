@@ -1,3 +1,4 @@
+#Might take a while to fully render the "galaxy"
 import turtle #module that provides the functionality for drawing graphics 
 import colorsys #color conversion module
 import math #module for mathematical operations
