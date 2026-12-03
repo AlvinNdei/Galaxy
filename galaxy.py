@@ -1,7 +1,7 @@
-import turtle
-import colorsys
-import math
-import random
+import turtle #module that provides the functionality for drawing graphics 
+import colorsys #color conversion module
+import math #module for mathematical operations
+import random #module that helps in randomizing 
 
 random.seed(7)
 TILT=0.45
